@@ -324,6 +324,52 @@ h1, h2, h3, h4, .hero__button, .project-card__link, .contact__button {
     font-size: 14px;
 }
 
+.project-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.project-card__action {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background: var(--primary-color);
+    color: var(--bg-color);
+    font: 700 13px/1.4 'JetBrains Mono', monospace;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card__action:hover {
+    background: #7dd3fc;
+    border-color: #7dd3fc;
+}
+
+.project-card__action--secondary {
+    border-color: var(--border-color);
+    background: var(--card-color-alt);
+    color: var(--text-color);
+}
+
+.project-card__action--secondary:hover {
+    border-color: var(--primary-color);
+    background: var(--card-color);
+}
+
+.project-card__action:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
 .contact__form {
     width: min(100%, 700px);
     margin: 0 auto;
